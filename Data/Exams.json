@@ -1,0 +1,12 @@
+[
+  {
+    "course": "Data Structures",
+    "date": "2027-01-10",
+    "focus": "Trees and Graphs"
+  },
+  {
+    "course": "Computer Networks",
+    "date": "2027-01-14",
+    "focus": "TCP/IP and Routing"
+  }
+]
